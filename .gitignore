@@ -1,0 +1,17 @@
+target/
+*.class
+*.jar
+*.log
+
+# Datos locales generados por la app
+biblioteca.dat
+Reporte_Sesion_*.txt
+
+# NetBeans
+nbproject/private/
+build/
+dist/
+
+# OS/editor
+.DS_Store
+Thumbs.db
